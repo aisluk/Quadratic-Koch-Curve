@@ -1,0 +1,14 @@
+F:\algorai\L1\Aiste_Lukosiute_L1\Aiste_Lukosiute_L1\obj\Debug\Aiste_Lukosiute_L1.csproj.AssemblyReference.cache
+F:\algorai\L1\Aiste_Lukosiute_L1\Aiste_Lukosiute_L1\obj\Debug\Aiste_Lukosiute_L1.csproj.CoreCompileInputs.cache
+D:\algorai\L1\Aiste_Lukosiute_L1\Aiste_Lukosiute_L1\obj\Debug\Aiste_Lukosiute_L1.csproj.AssemblyReference.cache
+D:\algorai\L1\Aiste_Lukosiute_L1\Aiste_Lukosiute_L1\obj\Debug\Aiste_Lukosiute_L1.csproj.CoreCompileInputs.cache
+D:\algorai\L1\Aiste_Lukosiute_L1\Aiste_Lukosiute_L1\bin\Debug\Aiste_Lukosiute_L1.exe.config
+D:\algorai\L1\Aiste_Lukosiute_L1\Aiste_Lukosiute_L1\bin\Debug\Aiste_Lukosiute_L1.exe
+D:\algorai\L1\Aiste_Lukosiute_L1\Aiste_Lukosiute_L1\bin\Debug\Aiste_Lukosiute_L1.pdb
+D:\algorai\L1\Aiste_Lukosiute_L1\Aiste_Lukosiute_L1\obj\Debug\Aiste_Lukosiute_L1.exe
+D:\algorai\L1\Aiste_Lukosiute_L1\Aiste_Lukosiute_L1\obj\Debug\Aiste_Lukosiute_L1.pdb
+F:\algorai\L1\Aiste_Lukosiute_L1\Aiste_Lukosiute_L1\bin\Debug\Aiste_Lukosiute_L1.exe.config
+F:\algorai\L1\Aiste_Lukosiute_L1\Aiste_Lukosiute_L1\bin\Debug\Aiste_Lukosiute_L1.exe
+F:\algorai\L1\Aiste_Lukosiute_L1\Aiste_Lukosiute_L1\bin\Debug\Aiste_Lukosiute_L1.pdb
+F:\algorai\L1\Aiste_Lukosiute_L1\Aiste_Lukosiute_L1\obj\Debug\Aiste_Lukosiute_L1.exe
+F:\algorai\L1\Aiste_Lukosiute_L1\Aiste_Lukosiute_L1\obj\Debug\Aiste_Lukosiute_L1.pdb
